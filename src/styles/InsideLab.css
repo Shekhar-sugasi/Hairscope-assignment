@@ -1,0 +1,44 @@
+.lab-panel {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+}
+
+.lab-title {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #00ffff;
+}
+
+.lab-subtitle {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.lab-body {
+  margin-top: 1.5rem;
+}
+
+.lab-actions {
+  margin-top: 1rem;
+}
+
+.exit-button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.exit-button:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.05);
+  color: white;
+}

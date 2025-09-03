@@ -1,0 +1,22 @@
+.center-lock {
+  display: flex;
+  margin-top: 1rem;
+}
+
+.lock {
+  width: 60px;
+  height: 60px;
+}
+
+.lock.animate {
+  animation: rotateLock 0.01s linear infinite;
+}
+
+@keyframes rotateLock {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
